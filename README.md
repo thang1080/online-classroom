@@ -1,6 +1,6 @@
 # Hệ thống Lớp học Trực tuyến (Online Classroom)
 
-Ứng dụng web hỗ trợ quản lý lớp học trực tuyến, cho phép giảng viên tạo lớp, đăng tải tài liệu, giao bài tập và học viên tham gia lớp học, nộp bài, theo dõi tiến độ học tập.
+Ứng dụng web hỗ trợ quản lý lớp học trực tuyến, cho phép giảng viên tạo lớp, đăng tải tài liệu, giao bài tập và sinh viên tham gia lớp học, nộp bài, theo dõi tiến độ học tập.
 
 ## Tính năng chính
 - **Quản lý tài khoản & Phân quyền:** Đăng ký, đăng nhập cho Giảng viên và Sinh viên.
@@ -9,13 +9,13 @@
 - **Bài tập & Chấm điểm:** Giao bài tập có thời hạn, sinh viên nộp bài trực tuyến và giảng viên chấm điểm, phản hồi.
 
 ## Công nghệ sử dụng
-- **Frontend:** React / HTML, CSS, JavaScript *(sửa lại theo tech stack của bạn)*
-- **Backend:** Node.js, Express *(sửa lại theo tech stack của bạn)*
-- **Database:** MongoDB / SQL Server *(sửa lại theo CSDL bạn dùng)*
+- **Frontend:** React, Vite, React Router, Axios
+- **Backend:** Node.js, Express
+- **Database:** MongoDB
 
 ## Hướng dẫn cài đặt và khởi chạy
 
 ### 1. Clone dự án về máy
 ```bash
-git clone [https://github.com/](https://github.com/)<ten-github-cua-ban>/online-classroom.git
+git clone [https://github.com/thang1080/online-classroom.git](https://github.com/thang1080/online-classroom.git)
 cd online-classroom
